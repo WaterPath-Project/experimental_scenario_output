@@ -1,0 +1,2 @@
+scenario,min_concentration,max_concentration,mean_concentration,median_concentration,std_concentration,percentile_95,percentile_99,total_concentration,average_concentration
+miroc5,1.0058507896501426e-05,417.70850129869996,7.996326522723113,1.0081832476903052,28.3571383692239,32.13598829330935,94.83057341002456,3606.343261748124,7.996326522723113

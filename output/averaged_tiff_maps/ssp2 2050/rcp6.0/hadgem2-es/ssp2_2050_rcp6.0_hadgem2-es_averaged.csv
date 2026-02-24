@@ -1,0 +1,2 @@
+scenario,min_concentration,max_concentration,mean_concentration,median_concentration,std_concentration,percentile_95,percentile_99,total_concentration,average_concentration
+hadgem2-es,1.0651048813448273e-06,64442.926753088155,339.4779311354162,30.066575497450323,2365.7762534015383,799.3350050810785,4792.113338822916,549954.2484393743,339.4779311354162
